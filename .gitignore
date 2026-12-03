@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+rsa_env/
+
+# IDE
+.vscode/
+.idea/
+
+# RSA Keys
+keys/
+*.pem
+*.key
+
+# Generated files
+encrypted/
+decrypted/
+reports/
+*.rsa
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
